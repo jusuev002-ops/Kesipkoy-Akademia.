@@ -1,0 +1,385 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    background: #021436;
+    color: #ffffff;
+    font-family: Onest, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    overflow-x: hidden;
+}
+
+
+h1, h2, h3 {
+    font-family: Literata, Georgia, serif;
+    line-height: 1.2;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+
+.kesipkoy-container {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.kesipkoy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+}
+
+.kesipkoy-header > a:first-child,
+.kesipkoy-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.academy {
+    width: auto;
+    margin: 0;
+    font-family: Literata, Georgia, serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.kesipkoy-logo img,
+.kesipkoy-header img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.kesipkoy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #021436;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    min-height: 48px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+.kesipkoy-button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.kesipkoy-button-small {
+    padding: 9px 16px;
+    min-height: 40px;
+    font-size: 15px;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+
+.kesipkoy-praktika {
+    padding: 38px 0 42px;
+}
+
+.kesipkoy-praktika h1 {
+    font-size: clamp(30px, 7vw, 48px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.kesipkoy-praktika h2 {
+    font-size: clamp(20px, 4vw, 26px);
+    margin-top: 20px;
+}
+
+.kesipkoy-praktika p {
+    color: #b4c3e3;
+    margin: 16px 0 24px;
+    max-width: 46ch;
+}
+
+.kesipkoy-schedule {
+    background: #06235c;
+    border: 1px solid #1b3b80;
+    border-radius: 18px;
+    padding: 18px;
+    margin-top: 32px;
+}
+
+.kesipkoy-schedule h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.kesipkoy-number {
+    display: flex;
+    gap: 16px;
+    padding: 13px 0;
+    border-top: 1px solid #1b3b80;
+}
+
+.kesipkoy-number time {
+    font-weight: 600;
+    min-width: 72px;
+    flex-shrink: 0;
+}
+
+.kesipkoy-number small {
+    display: block;
+    color: #b4c3e3;
+    font-size: 14px;
+}
+
+.kesipkoy-live {
+    background: #ffffff;
+    color: #021436;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 99px;
+    margin-left: 6px;
+}
+
+.kesipkoy-section {
+    padding: 38px 0;
+}
+
+.kesipkoy-section > .kesipkoy-container > h2 {
+    font-size: clamp(24px, 5vw, 30px);
+    margin-bottom: 20px;
+}
+
+.kesipkoy-information {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.kesipkoy-information-item {
+    border-left: 4px solid #ffffff;
+    padding: 4px 0 4px 14px;
+}
+
+.kesipkoy-information-item b {
+    display: block;
+    font-family: Literata, Georgia, serif;
+    font-size: 19px;
+}
+
+.kesipkoy-information-item span {
+    color: #b4c3e3;
+}
+
+.kesipkoy-description {
+    background: #06235c;
+    border: 1px solid #1b3b80;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    padding: 0 16px;
+}
+
+.kesipkoy-description summary {
+    cursor: pointer;
+    padding: 16px 0;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.kesipkoy-description summary::-webkit-details-marker {
+    display: none;
+}
+
+.kesipkoy-description summary::after {
+    content: "+";
+    font-size: 22px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.kesipkoy-description[open] summary::after {
+    content: "−";
+}
+
+.kesipkoy-description p {
+    margin: 0 0 16px;
+    color: #b4c3e3;
+}
+
+.kesipkoy-box {
+    background: #ffffff;
+    color: #021436;
+    border-radius: 20px;
+    padding: 26px 22px;
+}
+
+.kesipkoy-box h2 {
+    font-size: 26px;
+}
+
+.kesipkoy-box p {
+    margin: 12px 0 20px;
+}
+
+.kesipkoy-box .kesipkoy-button {
+    background: #021436;
+    color: #ffffff;
+}
+
+.kesipkoy-contact {
+    margin-top: 20px;
+    padding: 20px;
+    background: #06235c;
+    color: #ffffff;
+    border: 1px solid #1b3b80;
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+}
+
+.kesipkoy-contact[hidden] {
+    display: none;
+}
+
+.kesipkoy-call {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    color: #021436;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 10px;
+    min-height: 48px;
+}
+
+.kesipkoy-footer {
+    padding: 24px 0 36px;
+    color: #b4c3e3;
+    font-size: 15px;
+}
+
+@media (min-width: 600px) {
+    .kesipkoy-container {
+        padding: 0 24px;
+    }
+
+    .kesipkoy-information {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+
+    .kesipkoy-container {
+        padding: 0 16px;
+    }
+
+    .kesipkoy-header {
+        padding: 12px 0;
+    }
+
+    .academy {
+        font-size: 17px;
+    }
+
+    .kesipkoy-praktika {
+        padding: 28px 0 34px;
+    }
+
+    .kesipkoy-praktika h1 {
+        font-size: 32px;
+    }
+
+    .kesipkoy-praktika h2 {
+        font-size: 21px;
+    }
+
+    .kesipkoy-section {
+        padding: 28px 0;
+    }
+
+    .kesipkoy-schedule {
+        padding: 15px;
+    }
+
+    .kesipkoy-number {
+        gap: 10px;
+    }
+
+    .kesipkoy-box {
+        padding: 20px 16px;
+    }
+
+    .kesipkoy-contact {
+        padding: 15px;
+    }
+
+    .kesipkoy-button {
+        max-width: 100%;
+    }
+}
+
+
+.kesipkoy-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 20px;
+    background: #25D366;
+    color: #ffffff;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.kesipkoy-whatsapp:hover {
+    background: #1ebe5d;
+    transform: translateY(-2px);
+}
+
+.kesipkoy-whatsapp svg {
+    flex-shrink: 0;
+}
